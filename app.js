@@ -47,7 +47,7 @@
         { label: 'الطول', value: n2(r.length) + ' م' },
         { label: 'العرض', value: n2(r.width) + ' م' },
         { label: 'السُمك', value: n2(r.thickness) + ' م' },
-        { label: 'الخلطة', value: r.ratio.join(' : ') },
+        { label: 'الخلطة', value: r.ratio.join(':') },
         { label: 'معامل الحجم الجاف', value: n2(r.dryFactor) }
       ],
       lines: [
@@ -138,7 +138,7 @@
       inputs: [
         { label: 'المساحة', value: n2(r.area) + ' م²' },
         { label: 'السُمك', value: n2(r.thickness) + ' سم' },
-        { label: 'المونة', value: r.ratio.join(' : ') },
+        { label: 'المونة', value: r.ratio.join(':') },
         { label: 'معامل الحجم الجاف', value: n2(r.dryFactor) }
       ],
       lines: [
@@ -233,7 +233,7 @@
       html += '<section class="rep-sec">';
       html += '<h3 class="rep-sec__h"><span>' + m.num + '</span>' + m.title + '</h3>';
       html += '<p class="rep-sec__in">' + m.inputs.map(function (i) {
-        return '<span>' + i.label + ': <b>' + i.value + '</b></span>';
+        return '<span>' + i.label + ': <b><bdi dir="ltr">' + i.value + '</bdi></b></span>';
       }).join('') + '</p>';
       html += '<table class="rep-table"><thead><tr><th>البند</th><th>القيمة</th><th>المعادلة</th></tr></thead><tbody>';
       html += '<tr class="rep-table__hl"><td>' + m.headline.label + '</td><td><b>' + m.headline.value + ' ' + m.headline.unit + '</b></td><td></td></tr>';
